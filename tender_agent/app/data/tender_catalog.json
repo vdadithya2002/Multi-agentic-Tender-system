@@ -1,0 +1,74 @@
+[
+  {
+    "tender_id": "2025_NHAI_256994_2",
+    "title": "Integrated Work Contract for Road Safety Measures, Emergency Rectification Works, and Balance Work of Road Safety for ROB at Km 262.185 on NH-38",
+    "department": "National Highways Authority of India (NHAI), Regional Office Madurai",
+    "category": "Civil Works – Highways",
+    "description": "Integrated work contract involving road safety measures, emergency rectification works, and balance road safety works for ROB at Km 262.185 on NH-38 from Km 138.800 to Km 266.865 of Madurai to Tuticorin section in the State of Tamil Nadu on item rate basis (2nd Call).",
+    "pdfs": {
+      "details": "local_storage/tenders/tender1/tender1_details.pdf",
+      "bid_document": "local_storage/tenders/tender1/tender1_biddocument.pdf",
+      "boq": "local_storage/tenders/tender1/tender1_boq.pdf"
+    }
+  },
+  {
+    "tender_id": "2025_NHAI_255434_2",
+    "title": "Operation and Maintenance including Incident Management of Four laning of Trichy Bypass to Tovarankurichi – Madurai section",
+    "department": "National Highways Authority of India (NHAI), Regional Office Madurai",
+    "category": "Civil Works – Highways",
+    "description": "Operation and maintenance including incident management of four-lane highway from Km 0.000 to Km 124.840 of NH-45B (New NH-38) in the State of Tamil Nadu on item rate basis (2nd Call).",
+    "pdfs": {
+      "details": "local_storage/tenders/tender2/tender2_details.pdf",
+      "bid_document": "local_storage/tenders/tender2/tender2_biddocument.pdf",
+      "boq": "local_storage/tenders/tender2/tender2_boq.pdf"
+    }
+  },
+  {
+    "tender_id": "2025_BPSCL_259893_1",
+    "title": "Implementation of Facial Recognition based Attendance System in BPSCL",
+    "department": "Bokaro Power Supply Company (P) Limited – Material Management Department",
+    "category": "Miscellaneous Services",
+    "description": "Implementation of a facial recognition based attendance system at Bokaro Power Supply Company Limited (BPSCL), Bokaro Steel City.",
+    "pdfs": {
+      "details": "local_storage/tenders/tender3/tender3_details.pdf",
+      "bid_document": "local_storage/tenders/tender3/tender3_biddocument.pdf",
+      "boq": "local_storage/tenders/tender3/tender3_boq.pdf"
+    }
+  },
+  {
+    "tender_id": "2025_BSNL_259757_1",
+    "title": "Selection of Implementation Agency for SITC, Operation, and Maintenance of Surveillance System and e-Challan system with advanced analytics in Ahmedabad City",
+    "department": "Bharat Sanchar Nigam Limited (BSNL), Gujarat Telecom Circle, Office of CGMT, Ahmedabad",
+    "category": "Information Technology Services",
+    "description": "Selection of an implementation agency for supply, installation, testing, commissioning, operation, and maintenance of a city-wide surveillance system and e-Challan system with advanced analytics in Ahmedabad City.",
+    "pdfs": {
+      "details": "local_storage/tenders/tender4/tender4_details.pdf",
+      "bid_document": "local_storage/tenders/tender4/tender4_biddocument.pdf",
+      "boq": "local_storage/tenders/tender4/tender4_boq.pdf"
+    }
+  },
+  {
+    "tender_id": "2025_MCD_259892_1",
+    "title": "Imp./Construction of road from H.No. 54/4 to H.No. 45/A and H.No. 32 to H.No. 347/B/15 A, Hari Nagar Ashram, Ward No. 143, Siddarth Nagar, CNZ",
+    "department": "Municipal Corporation of Delhi – Civil Engineering Department",
+    "category": "Civil Works",
+    "description": "Improvement and construction of road works in Ward No. 143, Siddarth Nagar, Hari Nagar Ashram area by providing Ready Mix Concrete (RMC).",
+    "pdfs": {
+      "details": "local_storage/tenders/tender5/tender5_details.pdf",
+      "bid_document": "local_storage/tenders/tender5/tender5_biddocument.pdf",
+      "boq": "local_storage/tenders/tender5/tender5_boq.pdf"
+    }
+  },
+  {
+    "tender_id": "2025_NHAI_259673_1",
+    "title": "Hiring of Vehicle for Official Purpose PIU Kollam",
+    "department": "National Highways Authority of India (NHAI), RO–Thiruvananthapuram",
+    "category": "Hiring of Vehicles / Transport Services",
+    "description": "Hiring of commercial vehicles on a monthly hire basis for official use at PIU Kollam under the National Highways Authority of India.",
+    "pdfs": {
+      "details": "local_storage/tenders/tender6/tender6_details.pdf",
+      "bid_document": "local_storage/tenders/tender6/tender6_biddocument.pdf",
+      "boq": "local_storage/tenders/tender6/tender6_boq.pdf"
+    }
+  }
+]

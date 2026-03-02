@@ -1,0 +1,138 @@
+:root {
+  /* Government-style conservative palette */
+  --bg: #f6f7f9;
+  --panel: #ffffff;
+  --text: #0f2440;
+  --muted: #6b7785;
+  --accent: #0b4f83; /* deep government blue */
+  --accent-2: #0f6fb2;
+  --success: #1f7a50;
+  --danger: #a02828;
+  --radius: 8px;
+
+  /* Type */
+  --base-font: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif-heading: "Merriweather", Georgia, "Times New Roman", serif;
+  --line-height: 1.6;
+  --scale-1: 0.9rem;
+  --scale-2: 1rem;
+  --scale-3: 1.125rem;
+  --scale-4: 1.375rem;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background: linear-gradient(180deg, var(--bg), #eef2f6 60%);
+  color: var(--text);
+  font-family: var(--base-font);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: var(--line-height);
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Layout container */
+#root {
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 24px;
+}
+
+/* Page header */
+header.app-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+header.app-header h1 {
+  margin: 0;
+  font-family: var(--serif-heading);
+  font-size: 1.8rem;
+  color: var(--accent);
+  letter-spacing: 0.2px;
+}
+
+/* Subheading */
+.app-subtitle {
+  color: var(--muted);
+  margin-top: 6px;
+  font-size: var(--scale-2);
+}
+
+/* Cards */
+.card, .tender-card {
+  background: var(--panel);
+  border: 1px solid rgba(15,36,64,0.06);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(15,36,64,0.06);
+  margin-bottom: 14px;
+  text-align: left;
+}
+
+/* Tender list / card specifics */
+.tender-card h4 {
+  margin: 0 0 8px 0;
+  font-size: var(--scale-3);
+  color: var(--text);
+}
+.tender-meta {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-primary {
+  background: linear-gradient(180deg, var(--accent), var(--accent-2));
+  color: #fff;
+  border-color: rgba(0,0,0,0.06);
+}
+.btn-secondary {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid rgba(11,79,131,0.12);
+}
+.btn:focus { outline: 3px solid rgba(11,79,131,0.12); outline-offset: 2px; }
+.btn:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(11,79,131,0.06); }
+
+/* MSME profile box */
+.msme-box p { margin: 6px 0; color: var(--muted); }
+.msme-box b { color: var(--text); }
+
+/* Analysis & submission results */
+.result-block {
+  background: linear-gradient(180deg, #fff, #fbfdff);
+  border-left: 4px solid var(--accent);
+  padding: 12px 16px;
+  border-radius: 6px;
+}
+
+/* Utility */
+.row { display:flex; gap:16px; align-items:flex-start; }
+.col { flex: 1; }
+
+/* Tables / lists */
+.table-like { width:100%; border-collapse: collapse; }
+.table-like th, .table-like td { padding: 8px 10px; border-bottom: 1px solid rgba(15,36,64,0.04); }
+.table-like th { text-align: left; color: var(--muted); font-size: 0.95rem; }
+
+/* Responsive */
+@media (max-width: 800px) {
+  #root { padding: 12px; }
+  .row { flex-direction: column; }
+}

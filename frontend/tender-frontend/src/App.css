@@ -1,0 +1,42 @@
+/* App-level extras to complement index.css */
+.logo {
+  height: 56px;
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.app-brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.read-the-docs { color: var(--muted); }
+
+/* Tidy card/panel spacing used by components */
+.card { padding: 18px; }
+.tender-card { padding: 18px; }
+
+/* Simple footer */
+.app-footer {
+  margin-top: 28px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Small helpers */
+.badge {
+  display:inline-block;
+  padding:4px 8px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  background: rgba(11,79,131,0.08);
+  color: var(--accent);
+}
+
+/* Accessible focus for interactive items */
+a:focus, button:focus {
+  box-shadow: 0 0 0 4px rgba(11,79,131,0.08);
+  border-radius: 6px;
+}
