@@ -1,98 +1,114 @@
 # Multi-agentic Tender System
 
-AI-powered multi-agent platform designed to help MSMEs discover, analyze and submit bids for government tenders.
+AI-powered multi-agent platform that helps MSMEs discover relevant government tenders, analyze eligibility and risk, and prepare submission-ready document packs.
 
-This repository contains the full project including backend agents, API server, frontend interface and supporting data.
+## What is in this repository
+
+This repository contains the complete project:
+- Python/FastAPI backend with tender-analysis agents
+- React + Vite frontend dashboard
+- Tender catalog and reserved-item datasets
+- End-to-end orchestration logic for strategy, compliance, and submission packaging
+
+## Architecture Overview
+
+### Backend (`tender_agent/`)
+- FastAPI server in `app/api/main.py`
+- Multi-agent logic in `app/agents/`
+- Pipeline orchestration in `app/orchestrator.py`
+- Data files in `app/data/`
+- Utilities (PDF loading, Gemini client, storage helpers) in `app/utils/`
+
+### Frontend (`frontend/tender-frontend/`)
+- React + TypeScript + Vite application
+- Dashboard UI for profile input, tender listing, analysis, and submission flows
+- API integration under `src/api/`
 
 ## Repository Structure
 
-```
-frontend/                     # React/Vite frontend
-  tender-frontend/            # web UI project
-    src/                      # React components & pages
-    public/                   # static assets
-    package.json, tsconfig, etc.
-
-tender_agent/                 # Python backend and agents
-  app/                        # core application code and tests
-    agents/                   # individual multi-agent modules
-    api/                      # FastAPI server routes and formatters
-    data/                     # sample catalogs & reserved items
-    utils/                    # helpers (GCS loader, PDF loader, etc.)
-  requirements.txt            # Python dependencies
-  README.md                   # brief project description (original)
-
-local_storage/                # stores downloaded tenders and user data
-output/                       # generated submission packages
+```text
+.
+|-- frontend/
+|   `-- tender-frontend/
+|-- tender_agent/
+|   |-- app/
+|   |   |-- agents/
+|   |   |-- api/
+|   |   |-- data/
+|   |   `-- utils/
+|   |-- requirements.txt
+|   `-- README.md
+|-- .gitignore
+`-- README.md
 ```
 
-## Getting Started
+## Prerequisites
 
-### Prerequisites
-- Python 3.10+ (tested on Windows)
-- Node.js 18+ / npm or yarn for frontend
+- Python 3.10+
+- Node.js 18+
+- npm 9+
 
-### Backend Setup
+## Backend Setup and Run
 
 ```powershell
 cd tender_agent
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
+copy .env.example .env
 ```
 
-Create a `.env` file in `tender_agent/` to store any API keys or configuration. **Do not commit this file**. Example:
+Update `.env` with your own credentials.
 
-```
-OPENAI_API_KEY=your_key_here
-GEMINI_API_KEY=your_key_here
-```
-
-Before pushing to GitHub, ensure you remove or reset any real API keys from this file.
-
-#### Running the API
+Run API server:
 
 ```powershell
-uvicorn app.api.main:app --reload
+uvicorn app.api.main:app --reload --port 8000
 ```
 
-The server exposes endpoints under `/tenders`, `/analyze`, `/submission`, etc.
+API docs:
+- Swagger UI: `http://127.0.0.1:8000/docs`
+- Health: `http://127.0.0.1:8000/health`
 
-### Frontend Setup
+## Frontend Setup and Run
 
-```bash
-cd frontend/tender-frontend
-npm install           # or yarn
-npm run dev           # starts Vite dev server
+```powershell
+cd frontend\tender-frontend
+npm install
+npm run dev
 ```
 
-Visit `http://localhost:5173` to view the dashboard.
+Frontend runs by default at `http://localhost:5173`.
 
-### Testing
+## Core API Endpoints
 
-Backend unit tests can be run with:
+- `POST /msme/profile` Create/update MSME profile
+- `GET /msme/profile` Get active MSME profile
+- `GET /tenders/` List tenders from catalog
+- `POST /tenders/{tender_id}/analyze` Analyze selected tender
+- `POST /submission/` Run full submission pipeline
+- `GET /health` Service health check
 
-```bash
+## Testing
+
+Backend tests:
+
+```powershell
 cd tender_agent
 pytest
 ```
 
-### Packaging & Deployment
+## Security and Secrets
 
-- The `output/submission_package` directory holds generated documents for fees, technical, and financial proposals.
-- Adjust agent logic in `app/agents` as needed for new tender formats.
+- Do not commit `.env`, API keys, tokens, or service-account credentials.
+- Keep secrets in local environment variables or a secret manager.
+- `.gitignore` is configured to ignore `.env` and `*.env` files.
 
-## Security & Secrets
+## Development Notes
 
-- **Never commit API keys or credentials.** They belong in `.env` or a secret manager.
-- The provided `.gitignore` excludes `venv/`, `.env`, and other build artifacts.
-
-## Contributing
-
-1. Create a feature branch.
-2. Add tests for new logic.
-3. Submit a pull request with clear description.
+- `local_storage/` and `output/` are runtime artifacts and should not be committed.
+- If you add new agents, wire them through `app/orchestrator.py` and relevant API routes.
 
 ## License
 
-This project is released under the MIT License.
+MIT (or your preferred license, if updated later).
